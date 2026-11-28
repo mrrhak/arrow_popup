@@ -2,7 +2,7 @@ name: example
 description: Demo app for the arrow_popup package.
 publish_to: 'none'
 
-version: 1.0.1+1
+version: 2.0.0
 
 environment:
   sdk: ^3.13.5
@@ -10,6 +10,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  cupertino_ui: ^1.1.7
+  material_ui: ^1.11.1
   arrow_popup:
     path: ../
 
