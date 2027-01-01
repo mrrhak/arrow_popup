@@ -11,7 +11,7 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_ui: ^1.1.7
-  material_ui: ^1.11.1
+  material_ui: ^1.14.0
   arrow_popup:
     path: ../
 
